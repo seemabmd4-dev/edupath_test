@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>EDUPATH | Class 10 Maths 50 PYQ MCQ Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1); }
+    * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; touch-action: manipulation; }
+    html, body { width: 100%; max-width: 100vw; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f7ff;
+      background-image:
+        radial-gradient(rgba(79, 70, 229, 0.08) 1px, transparent 1px),
+        linear-gradient(155deg, #f8fafc 0%, #eef2ff 48%, #f0f9ff 100%);
+      background-size: 22px 22px, 100% 100%;
+      min-height: 100vh; min-height: 100dvh; color: #0f172a;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    button, a, input, select, textarea { touch-action: manipulation; -webkit-user-select: none; user-select: none; }
+    input, textarea { -webkit-user-select: text; user-select: text; }
+    button {
+      transform: translateZ(0); will-change: transform, opacity;
+      transition: transform 0.07s ease-out, background-color 0.07s ease-out, border-color 0.07s ease-out, opacity 0.07s ease-out;
+      cursor: pointer;
+    }
+    button:active { transform: scale(0.96) translateZ(0); }
+    .orb {
+      position: fixed; border-radius: 9999px; filter: blur(60px); z-index: -1; opacity: 0.32;
+      pointer-events: none; transform: translateZ(0); will-change: transform;
+      animation: floatOrb 16s ease-in-out infinite alternate;
+    }
+    @keyframes floatOrb {
+      0% { transform: translate3d(0px, 0px, 0) scale(1); }
+      100% { transform: translate3d(24px, 18px, 0) scale(1.05); }
+    }
+    @keyframes slideUpFade {
+      0% { opacity: 0; transform: translate3d(0, 8px, 0); }
+      100% { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale3d(0.96, 0.96, 1); }
+      100% { opacity: 1; transform: scale3d(1, 1, 1); }
+    }
+    .anim-enter { animation: slideUpFade 0.14s var(--ease-out-expo) both; will-change: transform, opacity; }
+    .anim-pop { animation: popIn 0.12s var(--ease-out-expo) both; will-change: transform, opacity; }
+    .day-card {
+      background: rgba(255, 255, 255, 0.97);
+      border: 1px solid rgba(255, 255, 255, 0.98);
+      box-shadow: 0 12px 30px -14px rgba(79, 70, 229, 0.12), 0 3px 10px rgba(15, 23, 42, 0.04);
+      transform: translateZ(0);
+    }
+    .brand-gradient { background: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #7c3aed 100%); }
+    .option-btn { transition: transform 0.06s ease-out, border-color 0.06s ease-out, background-color 0.06s ease-out; transform: translateZ(0); }
+    @media (hover: hover) {
+      .option-btn:hover { transform: translate3d(0, -1px, 0); border-color: #a5b4fc; background: #f5f7ff; }
+    }
+    .option-btn:active { transform: scale(0.985) translateZ(0); }
+    .option-btn.selected {
+      background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+      border-color: #4f46e5; color: #312e81;
+      box-shadow: 0 5px 14px -6px rgba(79, 70, 229, 0.28);
+    }
+    .option-btn.selected .opt-badge { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+    .star-btn { transition: transform 0.1s ease-out, color 0.08s; }
+    .star-btn:active { transform: scale(1.22); }
+    .rank-1 { background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #f59e0b; }
+    .rank-2 { background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); border: 1.5px solid #94a3b8; }
+    .rank-3 { background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%); border: 1.5px solid #ea580c; }
+    .slim-scroll { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    .slim-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+    .slim-scroll::-webkit-scrollbar-track { background: rgba(148, 163, 184, 0.14); border-radius: 9999px; }
+    .slim-scroll::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 9999px; }
+    @media (max-width: 639px) {
+      #scoreboardModal { align-items: flex-end !important; padding: 0 !important; }
+      #scoreboardModal > div { border-radius: 26px 26px 0 0 !important; max-height: 88dvh !important; width: 100% !important; max-width: 100% !important; }
+    }
+    .edupath-topbar {
+      background: linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(247,249,255,0.94) 100%);
+      box-shadow: 0 6px 24px -14px rgba(37, 99, 235, 0.22);
+    }
+    .hero-ring {
+      box-shadow: 0 0 0 7px rgba(79, 70, 229, 0.09), 0 20px 36px -14px rgba(79, 70, 229, 0.36);
+    }
+    .option-btn:focus-visible {
+      outline: 2px solid #4f46e5;
+      outline-offset: 2px;
+    }
+    .stat-tile {
+      background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.92), 0 6px 16px -10px rgba(15, 23, 42, 0.14);
+    }
+    /* Mobile-first polish & refined submit sheet */
+    .phone-pill-card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.99) 0%, rgba(244,247,255,0.96) 100%);
+      border: 1px solid rgba(199, 210, 254, 0.85);
+      box-shadow: 0 14px 32px -18px rgba(37, 99, 235, 0.25), 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .submit-sheet-hero {
+      background: linear-gradient(135deg, #eff6ff 0%, #eef2ff 55%, #f5f3ff 100%);
+      border: 1px solid #c7d2fe;
+    }
+    .edupath-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(env(safe-area-inset-bottom, 0px) + 74px);
+      transform: translateX(-50%) translateY(14px);
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.2s var(--ease-out-expo), opacity 0.2s ease-out;
+      max-width: min(92vw, 420px);
+    }
+    @media (min-width: 1024px) {
+      .edupath-toast { bottom: 24px; }
+    }
+    .edupath-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    @media (max-width: 639px) {
+      #activeQuestionCard { padding: 15px !important; border-radius: 22px !important; }
+      .option-btn { padding: 11px 12px !important; border-radius: 16px !important; }
+      #entrySection .day-card { padding: 22px 18px !important; border-radius: 24px !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-600 selection:text-white">
+  <div class="orb w-64 h-64 bg-indigo-300 top-[-40px] left-[-60px]"></div>
+  <div class="orb w-72 h-72 bg-sky-200 bottom-[-60px] right-[-60px]" style="animation-delay: -5s;"></div>
+
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-40 edupath-topbar backdrop-blur-xl border-b border-indigo-100/90">
+    <div class="max-w-5xl mx-auto px-3 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <img id="navLogo" src="" alt="EDUPATH Logo" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full object-cover ring-2 ring-indigo-200 shadow-sm hidden shrink-0" />
+        <div id="navLogoFallback" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full brand-gradient flex items-center justify-center font-extrabold text-white text-sm sm:text-lg shadow-md shrink-0">E</div>
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-lg font-extrabold tracking-tight text-slate-900 leading-none truncate">EDUPATH</h1>
+          <p class="text-[10px] sm:text-[11px] font-semibold text-indigo-600 mt-0.5 truncate">Edupath &bull; Syed Muhammad Imran</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <span id="savedUserPill" class="hidden max-w-[110px] sm:max-w-[150px] px-2.5 py-1.5 rounded-xl text-[11px] font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200 truncate"></span>
+        <button type="button" id="logoutStudentBtn" onclick="logoutSavedStudent()" class="hidden px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-xs font-bold text-rose-600 bg-rose-50 hover:bg-rose-100 border border-rose-200">
+          Logout
+        </button>
+        <button type="button" onclick="openScoreboard()" class="px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200">
+          Leaderboard
+        </button>
+        <button type="button" onclick="openAdminModal()" class="px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-xs font-bold text-white brand-gradient shadow-md hover:opacity-95">
+          Admin
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-3 sm:px-4 py-4 sm:py-8">
+    <!-- 1. Name Entry Screen -->
+    <section id="entrySection" class="max-w-md mx-auto anim-enter">
+      <div class="day-card rounded-[24px] sm:rounded-[30px] p-5 sm:p-8 text-center">
+        <div class="flex justify-center mb-3.5 sm:mb-5">
+          <img id="entryLogo" src="" alt="EDUPATH Logo" class="rounded-full object-cover ring-4 ring-indigo-100 shadow-xl hidden" style="width:76px;height:76px;" />
+          <div id="entryLogoFallback" class="w-[76px] h-[76px] sm:w-24 sm:h-24 rounded-full brand-gradient hero-ring flex items-center justify-center font-black text-white text-3xl sm:text-4xl">E</div>
+        </div>
+
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100 mb-2.5">
+          <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span> Live Board MCQ Portal
+        </span>
+        <h2 id="testTitleDisplay" class="text-lg sm:text-2xl font-extrabold text-slate-900 mb-1.5 leading-tight">Class 10 Maths Standard: 50 PYQ &amp; Figure MCQs</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mb-4 leading-relaxed">
+          Pehle apna naam dalein (<b>ek naam sirf ek hi baar</b> registered hoga). Ek baar naam dalne ke baad is device me save rahega — dobara naam dalne ke liye <b>Logout</b> dabayein.
+        </p>
+
+        <div class="flex items-center justify-center gap-3 sm:gap-4 mb-4 text-xs font-bold text-slate-600 bg-slate-50 rounded-2xl py-2.5 px-2 border border-slate-200/70">
+          <span id="metaQuestions">50 MCQs</span>
+          <span class="text-slate-300">|</span>
+          <span id="metaTimer">120 Mins</span>
+        </div>
+
+        <div class="text-left mb-3.5">
+          <label class="block text-xs font-bold text-slate-700 mb-1.5 ml-1">Student Full Name</label>
+          <input id="studentNameInput" type="text" placeholder="Apna poora naam likhein"
+            class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm font-semibold" />
+        </div>
+
+        <button type="button" onclick="startTest()" class="w-full py-3.5 rounded-2xl font-bold text-sm brand-gradient text-white shadow-lg hover:opacity-95">
+          Open Test Portal -&gt;
+        </button>
+
+        <p id="entryError" class="text-xs font-semibold text-rose-600 mt-3 hidden"></p>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Test Portal -->
+    <section id="testSection" class="hidden anim-enter pb-24 lg:pb-0">
+      <div class="day-card rounded-2xl px-3 py-2 sm:p-3.5 flex items-center justify-between gap-2 mb-3 sm:mb-4 sticky top-[58px] sm:top-[68px] z-30">
+        <div class="min-w-0 flex-1">
+          <p class="text-[9px] font-bold text-slate-400 uppercase tracking-wider leading-none">Candidate</p>
+          <p id="activeStudentName" class="text-xs sm:text-sm font-extrabold text-slate-900 truncate mt-0.5">-</p>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <span id="answeredBadge" class="px-2 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-[10px] sm:text-[11px] font-bold border border-emerald-100">0 Solved</span>
+          <span id="skippedBadge" class="hidden sm:inline-block px-2 py-1 rounded-lg bg-amber-50 text-amber-700 text-[10px] sm:text-[11px] font-bold border border-amber-100">0 Skipped</span>
+          <div class="px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200 flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse"></span>
+            <span id="timerDisplay" class="font-mono font-extrabold text-rose-600 text-xs sm:text-sm">120:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:hidden mb-3 px-0.5">
+        <div class="flex items-center justify-between text-[10px] font-bold text-slate-500 mb-1">
+          <span id="mobileProgressLabel">Question 1 of 50</span>
+          <span id="mobileProgressPct" class="text-indigo-600">0% Done</span>
+        </div>
+        <div class="w-full h-1.5 rounded-full bg-slate-200/80 overflow-hidden">
+          <div id="mobileProgressBar" class="h-full brand-gradient transition-all duration-150" style="width:0%"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+        <div class="lg:col-span-8">
+          <div id="activeQuestionCard" class="day-card rounded-[22px] sm:rounded-3xl p-4 sm:p-7 anim-enter"></div>
+
+          <div class="hidden lg:flex items-center justify-between gap-2 mt-4">
+            <button type="button" id="prevBtnDesk" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 shadow-sm">
+              &lt;- Previous
+            </button>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="skipQuestion()" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-50 border border-amber-200 text-amber-700 hover:bg-amber-100">
+                Skip -&gt;
+              </button>
+              <button type="button" id="nextBtnDesk" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl text-xs font-bold brand-gradient text-white shadow-md">
+                Next -&gt;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hidden lg:block lg:col-span-4 day-card rounded-3xl p-5 sticky top-[148px]">
+          <div class="flex items-center justify-between mb-2.5">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-700">Question Palette</h3>
+            <span id="progressText" class="text-[11px] font-bold text-indigo-600">0% Done</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden mb-3.5">
+            <div id="progressBar" class="h-full brand-gradient transition-all duration-150" style="width:0%"></div>
+          </div>
+
+          <div id="questionPalette" class="grid grid-cols-5 gap-2 max-h-72 overflow-y-auto slim-scroll pr-1 mb-4"></div>
+
+          <div class="flex flex-wrap gap-3 text-[10px] font-bold text-slate-500 mb-4">
+            <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded bg-emerald-500 inline-block"></i> Solved</span>
+            <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded bg-amber-400 inline-block"></i> Skipped</span>
+            <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded bg-slate-200 inline-block"></i> Pending</span>
+          </div>
+
+          <button type="button" onclick="openSubmitModal(false)" class="w-full py-3 rounded-2xl font-bold text-xs bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg">
+            Submit &amp; Lock Test
+          </button>
+        </aside>
+      </div>
+
+      <div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/96 backdrop-blur-xl border-t border-slate-200/90 px-2.5 py-2 shadow-[0_-8px_24px_-10px_rgba(15,23,42,0.12)]" style="padding-bottom: max(0.55rem, env(safe-area-inset-bottom));">
+        <div class="max-w-lg mx-auto grid grid-cols-4 gap-1.5">
+          <button type="button" id="prevBtnMob" onclick="prevQuestion()" class="py-2.5 rounded-xl text-[11px] font-bold bg-slate-100 text-slate-700">
+            &lt;- Prev
+          </button>
+          <button type="button" onclick="openPaletteSheet()" class="py-2.5 rounded-xl text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200/80">
+            Q&nbsp;<span id="mobQNum">1/50</span>
+          </button>
+          <button type="button" onclick="skipQuestion()" class="py-2.5 rounded-xl text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200/80">
+            Skip
+          </button>
+          <button type="button" id="nextBtnMob" onclick="nextQuestion()" class="py-2.5 rounded-xl text-[11px] font-bold brand-gradient text-white shadow-md">
+            Next -&gt;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Locked Result, Rating & Review -->
+    <section id="reviewSection" class="hidden space-y-3.5 sm:space-y-4 anim-enter">
+      <div class="day-card rounded-[24px] sm:rounded-[28px] p-4 sm:p-6 text-center">
+        <div class="flex items-center justify-center gap-2 flex-wrap mb-2">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            Test Locked Successfully
+          </span>
+          <button type="button" onclick="logoutSavedStudent()" class="px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100">
+            Logout Device
+          </button>
+        </div>
+        <h2 id="reviewStudentName" class="text-lg sm:text-2xl font-extrabold text-slate-900 leading-tight">Result Summary</h2>
+        <p id="reviewSubmittedAt" class="text-[11px] text-slate-500 mt-0.5 mb-3.5">-</p>
+
+        <div class="grid grid-cols-4 gap-2 max-w-md mx-auto">
+          <div class="p-2.5 sm:p-3 rounded-2xl stat-tile border border-indigo-200/90">
+            <p class="text-lg sm:text-2xl font-black text-indigo-700 leading-none" id="resPercent">0%</p>
+            <p class="text-[10px] font-bold text-indigo-600 mt-1">Score</p>
+          </div>
+          <div class="p-2.5 sm:p-3 rounded-2xl bg-emerald-50 border border-emerald-200">
+            <p class="text-lg sm:text-2xl font-black text-emerald-600 leading-none" id="resCorrect">0</p>
+            <p class="text-[10px] font-bold text-emerald-700 mt-1">Right</p>
+          </div>
+          <div class="p-2.5 sm:p-3 rounded-2xl bg-rose-50 border border-rose-200">
+            <p class="text-lg sm:text-2xl font-black text-rose-600 leading-none" id="resWrong">0</p>
+            <p class="text-[10px] font-bold text-rose-700 mt-1">Wrong</p>
+          </div>
+          <div class="p-2.5 sm:p-3 rounded-2xl bg-amber-50 border border-amber-200">
+            <p class="text-lg sm:text-2xl font-black text-amber-600 leading-none" id="resSkipped">0</p>
+            <p class="text-[10px] font-bold text-amber-700 mt-1">Skipped</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rating Box -->
+      <div id="ratingBox" class="day-card rounded-[22px] sm:rounded-[26px] p-4 sm:p-5 text-center border border-amber-200/80">
+        <p class="text-xs sm:text-sm font-extrabold text-slate-900">Test kaisa tha? EDUPATH ko Rate Karein</p>
+        <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5 mb-2.5">Koi website issue ya sujhav ho to likhein (sirf Admin ko dikhega)</p>
+        <div class="flex justify-center gap-2 text-2xl sm:text-3xl mb-3" id="starContainer">
+          <button type="button" onclick="setRating(1)" class="star-btn text-slate-300" data-star="1">&#9733;</button>
+          <button type="button" onclick="setRating(2)" class="star-btn text-slate-300" data-star="2">&#9733;</button>
+          <button type="button" onclick="setRating(3)" class="star-btn text-slate-300" data-star="3">&#9733;</button>
+          <button type="button" onclick="setRating(4)" class="star-btn text-slate-300" data-star="4">&#9733;</button>
+          <button type="button" onclick="setRating(5)" class="star-btn text-slate-300" data-star="5">&#9733;</button>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-2 max-w-lg mx-auto">
+          <input id="feedbackInput" type="text" placeholder="Koi website issue ya feedback? (Optional)"
+            class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+          <button type="button" onclick="submitRating()" class="px-5 py-2.5 rounded-xl text-xs font-bold brand-gradient text-white shadow-md shrink-0">
+            Submit Rating
+          </button>
+        </div>
+        <p id="ratingMsg" class="text-xs font-bold text-emerald-600 mt-2 hidden"></p>
+      </div>
+
+      <!-- PDF Portal -->
+      <div class="day-card rounded-2xl p-3 sm:p-4 border border-indigo-200/90">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <button type="button" onclick="openPdfPortal()" class="flex items-center gap-2.5 group flex-1 min-w-0 text-left">
+            <div class="w-9 h-9 rounded-xl brand-gradient text-white flex items-center justify-center font-extrabold text-[11px] shadow-sm shrink-0">
+              PDF
+            </div>
+            <div class="min-w-0">
+              <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 truncate">Question Paper &amp; Answer Key</h3>
+              <p class="text-[10px] text-slate-500 truncate">Edupath &bull; Syed Muhammad Imran</p>
+            </div>
+          </button>
+          <div class="grid grid-cols-2 sm:flex items-center gap-2 shrink-0">
+            <button type="button" onclick="openPdfPortal()" class="px-3 py-2 rounded-xl text-[11px] font-bold brand-gradient text-white shadow-sm">
+              Open PDF
+            </button>
+            <button type="button" id="downloadPdfBtn" onclick="downloadPdfPortal()" class="px-3 py-2 rounded-xl text-[11px] font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm">
+              Download
+            </button>
+          </div>
+        </div>
+        <p id="pdfPortalStatus" class="text-[11px] font-semibold text-rose-600 mt-2 hidden"></p>
+      </div>
+
+      <!-- Collapsible Answer Review -->
+      <div class="day-card rounded-[22px] sm:rounded-[26px] p-3.5 sm:p-5">
+        <button type="button" onclick="toggleReviewDetails()" class="w-full flex items-center justify-between gap-2 text-left">
+          <div class="min-w-0">
+            <p class="text-xs sm:text-sm font-extrabold text-slate-900">Detailed Answer Review</p>
+            <p id="stripMeta" class="text-[10px] sm:text-[11px] text-slate-500">Tap to view Right / Wrong answers</p>
+          </div>
+          <span id="reviewToggleBtn" class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-[11px] font-bold shrink-0">
+            Show Answers
+          </span>
+        </button>
+
+        <div id="reviewDetailsWrapper" class="hidden mt-4 pt-3.5 border-t border-slate-200/80 space-y-3">
+          <div class="flex flex-wrap gap-1.5" id="reviewFilterBar">
+            <button type="button" onclick="filterReview('all')" data-filter="all" class="rev-filter-btn px-3 py-1.5 rounded-full text-[11px] font-bold brand-gradient text-white">All</button>
+            <button type="button" onclick="filterReview('wrong')" data-filter="wrong" class="rev-filter-btn px-3 py-1.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200">Wrong</button>
+            <button type="button" onclick="filterReview('correct')" data-filter="correct" class="rev-filter-btn px-3 py-1.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Right</button>
+            <button type="button" onclick="filterReview('skipped')" data-filter="skipped" class="rev-filter-btn px-3 py-1.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">Skipped</button>
+          </div>
+          <div id="reviewQuestionsList" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Styled Test Submit Confirmation Modal -->
+  <div id="submitConfirmModal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm hidden items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeSubmitModal()">
+    <div class="w-full sm:max-w-md bg-white rounded-t-[28px] sm:rounded-3xl p-5 sm:p-6 shadow-2xl anim-pop" style="padding-bottom: max(1.3rem, env(safe-area-inset-bottom));">
+      <div class="w-10 h-1 bg-slate-300 rounded-full mx-auto mb-3 sm:hidden"></div>
+      <div class="submit-sheet-hero rounded-2xl p-3.5 mb-3.5 flex items-start gap-3">
+        <div class="w-11 h-11 rounded-2xl brand-gradient text-white flex items-center justify-center text-lg font-black shadow-md shrink-0">✓</div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="px-2 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider bg-indigo-600 text-white">Final Lock</span>
+            <span class="text-[10px] font-bold text-indigo-700">EDUPATH Alert</span>
+          </div>
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900 leading-tight mt-0.5">Submit &amp; Lock Test?</h3>
+          <p class="text-[11px] text-slate-600 mt-0.5">Ek baar submit hone ke baad answers edit nahi honge.</p>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-2 my-4 text-center">
+        <div class="p-2.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+          <p id="subSolvedCount" class="text-base font-black text-emerald-700">0</p>
+          <p class="text-[10px] font-bold text-emerald-600">Solved</p>
+        </div>
+        <div class="p-2.5 rounded-2xl bg-amber-50 border border-amber-200">
+          <p id="subSkippedCount" class="text-base font-black text-amber-700">0</p>
+          <p class="text-[10px] font-bold text-amber-600">Skipped</p>
+        </div>
+        <div class="p-2.5 rounded-2xl bg-slate-50 border border-slate-200">
+          <p id="subPendingCount" class="text-base font-black text-slate-700">0</p>
+          <p class="text-[10px] font-bold text-slate-500">Pending</p>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" onclick="closeSubmitModal()" class="py-3 rounded-2xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">
+          Wapas Test Me
+        </button>
+        <button type="button" id="confirmSubmitBtn" onclick="executeSubmitTest()" class="py-3 rounded-2xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg">
+          Confirm &amp; Lock
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Question Palette Bottom Sheet -->
+  <div id="paletteSheetModal" class="lg:hidden fixed inset-0 z-50 bg-slate-900/45 backdrop-blur-sm hidden items-end justify-center" onclick="if(event.target===this) closeModal('paletteSheetModal')">
+    <div class="w-full max-w-lg bg-white rounded-t-[28px] p-4 shadow-2xl anim-enter max-h-[82dvh] flex flex-col" style="padding-bottom: max(1.1rem, env(safe-area-inset-bottom));">
+      <div class="w-10 h-1 bg-slate-300 rounded-full mx-auto mb-3"></div>
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <h3 class="text-sm font-extrabold text-slate-900">All Questions &amp; Submit</h3>
+          <p class="text-[10px] font-semibold text-slate-500" id="mobPaletteSummary">0 Solved &bull; 0 Skipped</p>
+        </div>
+        <button type="button" onclick="closeModal('paletteSheetModal')" class="w-8 h-8 rounded-full bg-slate-100 text-slate-700 font-bold">&times;</button>
+      </div>
+      <div id="questionPaletteMobile" class="grid grid-cols-6 gap-2 overflow-y-auto slim-scroll pr-1 py-1 mb-4 max-h-[46dvh]"></div>
+      <button type="button" onclick="closeModal('paletteSheetModal'); openSubmitModal(false);" class="w-full py-3.5 rounded-2xl font-bold text-xs bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg">
+        Submit &amp; Lock Test
+      </button>
+    </div>
+  </div>
+
+  <!-- Leaderboard Modal -->
+  <div id="scoreboardModal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4" onclick="if(event.target===this) closeModal('scoreboardModal')">
+    <div class="day-card rounded-3xl w-full max-w-lg max-h-[86dvh] flex flex-col overflow-hidden anim-pop bg-white">
+      <div class="sm:hidden pt-2.5 pb-1 brand-gradient flex justify-center">
+        <div class="w-10 h-1 rounded-full bg-white/40"></div>
+      </div>
+      <div class="px-4 py-3.5 sm:p-5 brand-gradient text-white flex items-center justify-between gap-2 shrink-0">
+        <div class="min-w-0">
+          <h3 class="font-extrabold text-base sm:text-lg leading-none">🏆 Leaderboard</h3>
+          <p id="scoreboardStatusText" class="text-[11px] font-medium text-indigo-100 mt-1 truncate">Loading rankings...</p>
+        </div>
+        <button type="button" onclick="closeModal('scoreboardModal')" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white font-bold flex items-center justify-center shrink-0">&times;</button>
+      </div>
+      <div id="scoreboardBody" class="p-3 sm:p-4 overflow-y-auto slim-scroll space-y-2.5 text-sm flex-1" style="padding-bottom: max(1rem, env(safe-area-inset-bottom));"></div>
+    </div>
+  </div>
+
+  <!-- Smooth Scrollable In-App PDF Viewer Modal -->
+  <div id="pdfViewerModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closePdfModal()">
+    <div class="w-full h-full sm:h-[92dvh] sm:max-w-4xl bg-slate-900 text-slate-100 sm:rounded-3xl flex flex-col overflow-hidden shadow-2xl border border-slate-700/80 anim-pop">
+      <div class="px-3 sm:px-5 py-2.5 sm:py-3 bg-slate-800 border-b border-slate-700 flex items-center justify-between gap-2 shrink-0">
+        <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
+          <button type="button" id="pdfPrevBtn" onclick="pdfPrevPage()" class="px-2.5 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-bold disabled:opacity-40">Prev</button>
+          <span id="pdfPageInfo" class="text-xs font-bold px-1 whitespace-nowrap">1 / -</span>
+          <button type="button" id="pdfNextBtn" onclick="pdfNextPage()" class="px-2.5 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-bold disabled:opacity-40">Next</button>
+        </div>
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button type="button" onclick="pdfZoom(-0.15)" class="px-2.5 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-bold">-</button>
+          <span id="pdfZoomInfo" class="text-xs font-bold">100%</span>
+          <button type="button" onclick="pdfZoom(0.15)" class="px-2.5 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-bold">+</button>
+          <button type="button" onclick="downloadPdfPortal()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">Save</button>
+          <button type="button" onclick="closePdfModal()" class="w-8 h-8 rounded-lg bg-rose-600/90 hover:bg-rose-500 text-white font-bold">&times;</button>
+        </div>
+      </div>
+
+      <!-- Page Scrubber / Scrollbar Strip -->
+      <div class="px-3 sm:px-5 py-2 bg-slate-900/95 border-b border-slate-800 flex items-center gap-3 shrink-0">
+        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 shrink-0">Page Scroll</span>
+        <input id="pdfPageScrubber" type="range" min="1" max="1" value="1" oninput="scrubPdfPage(this.value)"
+          class="flex-1 accent-indigo-500 cursor-pointer h-2 rounded-lg bg-slate-700" />
+        <span id="pdfScrollPct" class="text-[11px] font-mono font-bold text-indigo-300 w-10 text-right shrink-0">0%</span>
+      </div>
+
+      <div id="pdfScrollContainer" onscroll="onPdfContainerScroll()" class="flex-1 overflow-y-auto overflow-x-auto slim-scroll p-3 sm:p-5 flex flex-col items-center gap-4 bg-slate-950/70">
+        <p id="pdfViewerStatus" class="text-xs text-slate-300">Loading PDF...</p>
+        <div id="pdfPagesStack" class="w-full flex flex-col items-center gap-4"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div id="adminModal" class="fixed inset-0 z-50 bg-slate-900/45 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4" onclick="if(event.target===this) closeModal('adminModal')">
+    <div class="day-card rounded-3xl w-full max-w-2xl max-h-[90dvh] overflow-y-auto slim-scroll p-4 sm:p-6 anim-pop">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-extrabold text-base sm:text-lg text-slate-900">Admin Control Panel</h3>
+        <button type="button" onclick="closeModal('adminModal')" class="w-8 h-8 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold">&times;</button>
+      </div>
+
+      <div id="adminLoginBox">
+        <label class="block text-xs font-bold text-slate-700 mb-1.5">Admin Password</label>
+        <input id="adminPasswordInput" type="password" placeholder="Enter admin password"
+          class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm mb-3 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        <button type="button" onclick="adminLogin()" class="w-full py-2.5 rounded-xl font-bold text-sm brand-gradient text-white">
+          Login as Admin
+        </button>
+        <p id="adminLoginError" class="text-xs font-semibold text-rose-600 mt-2 hidden"></p>
+      </div>
+
+      <div id="adminPanelBox" class="hidden space-y-6">
+        <div class="space-y-3 pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Test &amp; EDUPATH Logo Settings</h4>
+          <input id="adminTestTitle" type="text" placeholder="Test Title" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold" />
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[10px] font-bold text-slate-500 mb-1">Timer (Minutes)</label>
+              <input id="adminTimer" type="number" min="1" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold" />
+            </div>
+            <div>
+              <label class="block text-[10px] font-bold text-slate-500 mb-1">Change EDUPATH Logo</label>
+              <input id="adminLogoInput" type="file" accept="image/*" class="w-full text-[11px] text-slate-600 bg-slate-50 border border-slate-200 rounded-xl p-1.5" />
+            </div>
+          </div>
+          <label class="flex items-center justify-between p-3 rounded-xl bg-indigo-50/70 border border-indigo-100 cursor-pointer">
+            <div>
+              <p class="text-xs font-bold text-slate-900">Public Scoreboard</p>
+              <p class="text-[11px] text-slate-500">Sirf Admin hi scoreboard public/private kar sakta hai</p>
+            </div>
+            <input id="adminPublicToggle" type="checkbox" class="w-4 h-4 accent-indigo-600" />
+          </label>
+          <button type="button" onclick="saveAdminSettings()" class="w-full py-2.5 rounded-xl font-bold text-xs bg-emerald-600 hover:bg-emerald-500 text-white">
+            Save Settings &amp; Update Logo
+          </button>
+          <p id="adminSettingsMsg" class="text-xs font-bold text-emerald-600 hidden"></p>
+        </div>
+
+        <div class="space-y-3 pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Question Paper PDF Manager</h4>
+          <div class="p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-100 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="min-w-0">
+                <p class="text-xs font-extrabold text-slate-900">Upload / Replace PDF</p>
+                <p id="adminPdfStatus" class="text-[11px] text-slate-500 truncate">Checking PDF status...</p>
+              </div>
+              <button type="button" onclick="downloadPdfPortal()" class="px-3.5 py-2 rounded-xl text-[11px] font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm shrink-0">
+                Download PDF
+              </button>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="adminPdfInput" type="file" accept="application/pdf,.pdf" class="flex-1 text-[11px] text-slate-600 bg-white border border-slate-200 rounded-xl p-1.5" />
+              <button type="button" onclick="uploadAdminPdf()" class="px-4 py-2 rounded-xl text-xs font-bold brand-gradient text-white shadow-sm shrink-0">
+                Upload PDF
+              </button>
+            </div>
+            <p id="adminPdfMsg" class="text-[11px] font-bold hidden"></p>
+          </div>
+        </div>
+
+        <div class="pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 mb-2">All Attempts, Locked Folders &amp; Ratings</h4>
+          <div id="adminFoldersList" class="space-y-2 max-h-56 overflow-y-auto slim-scroll pr-1"></div>
+        </div>
+
+        <div class="space-y-2.5 pb-4 border-b border-slate-200">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Add New MCQ Question</h4>
+          <textarea id="newQ" rows="2" placeholder="Question yahan likhein..." class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs"></textarea>
+          <div class="grid grid-cols-2 gap-2">
+            <input id="optA" type="text" placeholder="Option A" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+            <input id="optB" type="text" placeholder="Option B" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+            <input id="optC" type="text" placeholder="Option C" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+            <input id="optD" type="text" placeholder="Option D" class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs" />
+          </div>
+          <div class="flex gap-2">
+            <select id="correctOpt" class="flex-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold">
+              <option value="A">Correct: A</option>
+              <option value="B">Correct: B</option>
+              <option value="C">Correct: C</option>
+              <option value="D">Correct: D</option>
+            </select>
+            <button type="button" onclick="addQuestion()" class="px-5 py-2 rounded-xl font-bold text-xs brand-gradient text-white">+ Add MCQ</button>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-600 mb-2">Current Questions</h4>
+          <div id="adminQuestionsList" class="space-y-2 max-h-40 overflow-y-auto slim-scroll pr-1"></div>
+        </div>
+
+        <button type="button" onclick="adminLogout()" class="w-full py-2 rounded-xl text-xs font-bold bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100">
+          Logout Admin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const SAVED_NAME_KEY = "edupath_saved_student_name_v1";
+    let appState = { settings: {}, is_admin: false, questions: [], scores: [] };
+    let currentStudent = "";
+    let selectedAnswers = {};
+    let skippedSet = new Set();
+    let currentIdx = 0;
+    let timerInterval = null;
+    let chosenRating = 0;
+    let lockedReviewData = null;
+    let currentReviewFilter = "all";
+    let pendingAutoSubmit = false;
+    let isSubmittingTest = false;
+
+    function getSavedStudentName() {
+      try { return (localStorage.getItem(SAVED_NAME_KEY) || "").trim(); } catch (_) { return ""; }
+    }
+    function setSavedStudentName(name) {
+      try {
+        if (name) localStorage.setItem(SAVED_NAME_KEY, name);
+        else localStorage.removeItem(SAVED_NAME_KEY);
+      } catch (_) {}
+      syncSavedStudentUI();
+    }
+    function syncSavedStudentUI() {
+      const saved = getSavedStudentName();
+      const pill = document.getElementById("savedUserPill");
+      const logoutBtn = document.getElementById("logoutStudentBtn");
+      const input = document.getElementById("studentNameInput");
+      if (saved) {
+        if (pill) { pill.textContent = saved; pill.classList.remove("hidden"); }
+        if (logoutBtn) logoutBtn.classList.remove("hidden");
+        if (input && !input.value) input.value = saved;
+      } else {
+        if (pill) pill.classList.add("hidden");
+        if (logoutBtn) logoutBtn.classList.add("hidden");
+      }
+    }
+    function logoutSavedStudent() {
+      clearInterval(timerInterval);
+      setSavedStudentName("");
+      currentStudent = "";
+      selectedAnswers = {};
+      skippedSet = new Set();
+      lockedReviewData = null;
+      const input = document.getElementById("studentNameInput");
+      if (input) input.value = "";
+      document.getElementById("entryError").classList.add("hidden");
+      document.getElementById("testSection").classList.add("hidden");
+      document.getElementById("reviewSection").classList.add("hidden");
+      document.getElementById("entrySection").classList.remove("hidden");
+      showEdupathToast(`${data.student_name} ka test lock ho gaya (${pct}%)`);
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+
+    function formatMath(text) {
+      if (!text) return "";
+      let s = String(text);
+      s = s.replace(/sqrt\(\s*6\s*\+\s*sqrt\(\s*6\s*\+\s*sqrt\(\s*6\s*\+\s*\.\.\.\s*\)\s*\)\s*\)/g,
+        '<span class="inline-flex items-center align-middle mx-1 font-semibold"><span class="text-lg leading-none mr-0.5">&radic;</span><span class="border-t-2 border-slate-800 px-1.5 pt-0.5 inline-flex items-center gap-0.5">6 + <span class="text-base leading-none">&radic;</span><span class="border-t border-slate-800 px-1 pt-0.5 inline-flex items-center gap-0.5">6 + <span class="text-sm leading-none">&radic;</span><span class="border-t border-slate-800 px-1 pt-0.5">6 + &hellip;</span></span></span></span>'
+      );
+      for (let k = 0; k < 2; k++) {
+        s = s.replace(/sqrt\(([^()]+)\)/g, '<span class="inline-flex items-center align-middle"><span class="font-bold mr-0.5">&radic;</span><span class="border-t border-current px-0.5 leading-tight">$1</span></span>');
+      }
+      s = s.replace(/\bpi\b/g, '&pi;').replace(/\btheta\b/g, '&theta;').replace(/\balpha\b/g, '&alpha;').replace(/\bbeta\b/g, '&beta;').replace(/\bdeg\b/g, '&deg;');
+      s = s.replace(/_([a-zA-Z0-9]+)/g, '<sub class="text-[0.72em] leading-none">$1</sub>');
+      s = s.replace(/\^([a-zA-Z0-9()+-]+)/g, (m, exp) => `<sup class="text-[0.72em] font-bold leading-none ml-0.5">${exp.replace(/[()]/g, "")}</sup>`);
+      return s;
+    }
+
+    function getQuestionFigureSVG(qText) {
+      if (!qText) return "";
+      const t = String(qText);
+      const wrap = (svg, caption) => `
+        <div class="my-3.5 p-2.5 sm:p-4 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col items-center justify-center">
+          <div class="w-full max-w-[260px] sm:max-w-[320px] flex justify-center">${svg}</div>
+          ${caption ? `<p class="text-[10px] sm:text-[11px] font-bold text-slate-500 mt-1.5 text-center">${caption}</p>` : ""}
+        </div>`;
+      if (/\bFig\.\s*1(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 190" class="w-full h-auto"><line x1="20" y1="80" x2="245" y2="80" stroke="#94a3b8" stroke-width="1.5"/><line x1="100" y1="15" x2="100" y2="178" stroke="#94a3b8" stroke-width="1.5"/><path d="M 48 16 Q 130 220 212 16" fill="none" stroke="#2563eb" stroke-width="2.5"/><circle cx="70" cy="80" r="3.5" fill="#0f172a"/><circle cx="190" cy="80" r="3.5" fill="#0f172a"/><circle cx="100" cy="128" r="3.5" fill="#0f172a"/></svg>`, "Fig. 1: y = p(x)");
+      if (/\bFig\.\s*2(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 200" class="w-full h-auto"><polygon points="70,35 130,71 70,175" fill="#dbeafe" opacity="0.85"/><line x1="20" y1="100" x2="240" y2="100" stroke="#94a3b8" stroke-width="1.4"/><line x1="70" y1="15" x2="70" y2="190" stroke="#94a3b8" stroke-width="1.4"/><line x1="40" y1="17" x2="205" y2="116" stroke="#2563eb" stroke-width="2.2"/><line x1="55" y1="190" x2="170" y2="25" stroke="#2563eb" stroke-width="2.2"/></svg>`, "Fig. 2: Shaded triangle");
+      if (/\bFig\.\s*3(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 175" class="w-full h-auto"><polygon points="130,22 30,150 230,150" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="75" y1="92" x2="185" y2="92" stroke="#2563eb" stroke-width="2"/></svg>`, "Fig. 3: DE || BC");
+      if (/\bFig\.\s*4(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 165" class="w-full h-auto"><polygon points="65,30 195,30 235,140 25,140" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="25" y1="140" x2="195" y2="30" stroke="#2563eb" stroke-width="1.8"/><line x1="235" y1="140" x2="65" y2="30" stroke="#2563eb" stroke-width="1.8"/></svg>`, "Fig. 4: Trapezium ABCD");
+      if (/\bFig\.\s*5(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 155" class="w-full h-auto"><polygon points="95,22 28,128 232,128" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="95" y1="22" x2="95" y2="128" stroke="#2563eb" stroke-width="2"/></svg>`, "Fig. 5: AD perp BC");
+      if (/\bFig\.\s*6(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 175" class="w-full h-auto"><circle cx="95" cy="88" r="62" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="132" y1="38" x2="132" y2="138" stroke="#2563eb" stroke-width="2.2"/><line x1="132" y1="38" x2="218" y2="88" stroke="#0ea5e9" stroke-width="2"/><line x1="132" y1="138" x2="218" y2="88" stroke="#0ea5e9" stroke-width="2"/></svg>`, "Fig. 6: Tangents TP & TQ");
+      if (/\bFig\.\s*7(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 185" class="w-full h-auto"><polygon points="150,20 26,155 224,155" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="132" cy="112" r="43" fill="none" stroke="#2563eb" stroke-width="2"/></svg>`, "Fig. 7: Incircle");
+      if (/\bFig\.\s*8(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 165" class="w-full h-auto"><polygon points="22,135 225,135 225,22" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="150" y1="135" x2="225" y2="22" stroke="#2563eb" stroke-width="1.8"/></svg>`, "Fig. 8: Tower BT");
+      if (/\bFig\.\s*9(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 260 190" class="w-full h-auto"><line x1="75" y1="100" x2="75" y2="165" stroke="#0f172a" stroke-width="2"/><line x1="150" y1="18" x2="150" y2="165" stroke="#0f172a" stroke-width="2"/><line x1="75" y1="100" x2="150" y2="18" stroke="#2563eb" stroke-width="1.8"/></svg>`, "Fig. 9: Building & Tower");
+      if (/\bFig\.\s*10(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 220 185" class="w-full h-auto"><circle cx="110" cy="95" r="70" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M 110 25 A 70 70 0 0 1 180 95 L 110 25 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/></svg>`, "Fig. 10: Minor segment");
+      if (/\bFig\.\s*11(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 220 185" class="w-full h-auto"><circle cx="110" cy="98" r="70" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M 49 63 A 70 70 0 0 1 171 63 L 49 63 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/></svg>`, "Fig. 11: Shaded segment");
+      if (/\bFig\.\s*12(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 220 190" class="w-full h-auto"><polygon points="90,22 52,135 128,135" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M 52 135 A 38 38 0 0 0 128 135" fill="none" stroke="#0f172a" stroke-width="1.8"/></svg>`, "Fig. 12: Toy");
+      if (/\bFig\.\s*13(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 220 190" class="w-full h-auto"><ellipse cx="98" cy="40" rx="48" ry="12" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M 50 40 L 50 155 A 48 12 0 0 0 146 155 L 146 40" fill="none" stroke="#0f172a" stroke-width="1.8"/></svg>`, "Fig. 13: Scooped cylinder");
+      if (/\bFig\.\s*14(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 280 185" class="w-full h-auto"><rect x="30" y="110" width="44" height="40" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><rect x="74" y="86" width="44" height="64" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/><rect x="118" y="30" width="44" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/><rect x="162" y="54" width="44" height="96" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/></svg>`, "Fig. 14: Frequency histogram");
+      if (/\bFig\.\s*15(?!\d)/.test(t)) return wrap(`<svg viewBox="0 0 200 200" class="w-full max-w-[190px] h-auto"><circle cx="100" cy="100" r="82" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/><line x1="100" y1="18" x2="100" y2="182" stroke="#0f172a" stroke-width="1.5"/><line x1="18" y1="100" x2="182" y2="100" stroke="#0f172a" stroke-width="1.5"/></svg>`, "Fig. 15: Spinner");
+      return "";
+    }
+
+    async function loadState() {
+      try {
+        const res = await fetch("/api/state", { credentials: "same-origin", cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && Array.isArray(data.questions)) {
+          appState = data;
+          applyBranding(appState.settings || {});
+          document.getElementById("metaQuestions").textContent = `${appState.questions.length} MCQs`;
+          document.getElementById("metaTimer").textContent = `${(appState.settings && appState.settings.timer_minutes) || 120} Mins`;
+        }
+      } catch (err) {
+        console.error("Failed to load state:", err);
+      }
+    }
+
+    function applyBranding(s) {
+      document.getElementById("testTitleDisplay").textContent = s.test_title || "Class 10 Maths Standard: 50 PYQ & Figure MCQs";
+      const hasLogo = Boolean(s.logo_url && s.logo_url.length > 0);
+      ["navLogo", "entryLogo"].forEach(id => {
+        const el = document.getElementById(id);
+        const fb = document.getElementById(id + "Fallback");
+        if (hasLogo) {
+          el.src = s.logo_url + "?t=" + Date.now();
+          el.classList.remove("hidden"); fb.classList.add("hidden");
+        } else {
+          el.classList.add("hidden"); fb.classList.remove("hidden");
+        }
+      });
+    }
+
+    async function startTest(overrideName = "") {
+      const name = (overrideName || document.getElementById("studentNameInput").value || "").trim();
+      const err = document.getElementById("entryError");
+      err.classList.add("hidden");
+      if (!name) {
+        err.textContent = "Kripya apna poora naam likhein!";
+        err.classList.remove("hidden");
+        return;
+      }
+      try {
+        await loadState();
+        const res = await fetch("/api/start-test", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ name })
+        });
+        const data = await res.json();
+        if (!data.ok) {
+          err.textContent = data.msg || "Test start nahi ho saka.";
+          err.classList.remove("hidden");
+          return;
+        }
+        currentStudent = data.student_name || data.name || name;
+        setSavedStudentName(currentStudent);
+
+        if (data.locked) {
+          showReviewScreen(data);
+          return;
+        }
+        if (!appState.questions || appState.questions.length === 0) {
+          err.textContent = "Abhi koi question add nahi hai. Admin se contact karein.";
+          err.classList.remove("hidden");
+          return;
+        }
+        selectedAnswers = {};
+        skippedSet = new Set();
+        currentIdx = 0;
+        document.getElementById("activeStudentName").textContent = currentStudent;
+        document.getElementById("entrySection").classList.add("hidden");
+        document.getElementById("reviewSection").classList.add("hidden");
+        document.getElementById("testSection").classList.remove("hidden");
+        renderCurrentQuestion();
+        renderPalette();
+        startTimer(((appState.settings && appState.settings.timer_minutes) || 120) * 60);
+        window.scrollTo({ top: 0, behavior: "auto" });
+      } catch (e) {
+        err.textContent = "Server se connect nahi ho paya. Kripya dobara koshish karein.";
+        err.classList.remove("hidden");
+      }
+    }
+
+    function renderCurrentQuestion() {
+      const qs = appState.questions || [];
+      const card = document.getElementById("activeQuestionCard");
+      if (!qs.length) {
+        card.innerHTML = `<p class="text-sm text-slate-500 text-center py-8">Abhi questions add nahi hue hain.</p>`;
+        return;
+      }
+      if (currentIdx < 0) currentIdx = 0;
+      if (currentIdx >= qs.length) currentIdx = qs.length - 1;
+      const q = qs[currentIdx];
+      const qidStr = String(q.id);
+
+      card.innerHTML = `
+        <div class="flex items-center justify-between mb-3">
+          <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-extrabold border border-indigo-100">
+            Question ${currentIdx + 1} of ${qs.length}
+          </span>
+          ${skippedSet.has(qidStr) && !selectedAnswers[qidStr] ? `<span class="text-[11px] font-bold text-amber-600">Skipped</span>` : ""}
+        </div>
+        <h3 class="text-[14px] sm:text-lg font-extrabold text-slate-900 leading-snug mb-2.5">${formatMath(q.question)}</h3>
+        ${getQuestionFigureSVG(q.question)}
+        <div class="space-y-2 sm:space-y-2.5 mt-3">
+          ${["A", "B", "C", "D"].map(opt => {
+            const val = q["opt_" + opt.toLowerCase()];
+            const isSel = selectedAnswers[qidStr] === opt ? "selected" : "";
+            return `
+              <button type="button" data-opt="${opt}" onclick="selectOption('${qidStr}', '${opt}')"
+                class="option-btn ${isSel} w-full text-left p-3 sm:p-3.5 rounded-2xl border border-slate-200 bg-slate-50/75 flex items-center gap-2.5 sm:gap-3 text-[13px] sm:text-sm font-semibold text-slate-700">
+                <span class="opt-badge w-7 h-7 rounded-xl border border-slate-300 bg-white flex items-center justify-center text-xs font-extrabold text-slate-600 shrink-0">${opt}</span>
+                <span class="leading-snug">${formatMath(val)}</span>
+              </button>`;
+          }).join("")}
+        </div>
+      `;
+
+      const isFirst = currentIdx === 0;
+      const isLast = currentIdx === qs.length - 1;
+      ["prevBtnDesk", "prevBtnMob"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.disabled = isFirst; el.classList.toggle("opacity-45", isFirst); }
+      });
+      ["nextBtnDesk", "nextBtnMob"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = isLast ? "Submit" : "Next ->";
+      });
+      const mobQNum = document.getElementById("mobQNum");
+      if (mobQNum) mobQNum.textContent = `${currentIdx + 1}/${qs.length}`;
+      const mobLabel = document.getElementById("mobileProgressLabel");
+      if (mobLabel) mobLabel.textContent = `Question ${currentIdx + 1} of ${qs.length}`;
+    }
+
+    function selectOption(qId, opt) {
+      const id = String(qId);
+      selectedAnswers[id] = opt;
+      skippedSet.delete(id);
+      document.querySelectorAll("#activeQuestionCard .option-btn").forEach(btn => {
+        btn.classList.toggle("selected", btn.getAttribute("data-opt") === opt);
+      });
+      renderPalette();
+    }
+
+    function skipQuestion() {
+      const qs = appState.questions || [];
+      if (!qs.length) return;
+      const qidStr = String(qs[currentIdx].id);
+      if (!selectedAnswers[qidStr]) skippedSet.add(qidStr);
+      if (currentIdx < qs.length - 1) currentIdx++;
+      renderCurrentQuestion();
+      renderPalette();
+    }
+
+    function prevQuestion() { if (currentIdx > 0) { currentIdx--; renderCurrentQuestion(); renderPalette(); } }
+    function nextQuestion() {
+      const qs = appState.questions || [];
+      if (currentIdx < qs.length - 1) { currentIdx++; renderCurrentQuestion(); renderPalette(); }
+      else openSubmitModal(false);
+    }
+    function jumpTo(idx) { currentIdx = idx; renderCurrentQuestion(); renderPalette(); closeModal("paletteSheetModal"); }
+    function openPaletteSheet() { renderPalette(); const m = document.getElementById("paletteSheetModal"); m.classList.remove("hidden"); m.classList.add("flex"); }
+
+    function renderPalette() {
+      const qs = appState.questions || [];
+      const solvedCount = Object.keys(selectedAnswers).length;
+      const skippedCount = skippedSet.size;
+      const pct = qs.length ? Math.round((solvedCount / qs.length) * 100) : 0;
+
+      document.getElementById("answeredBadge").textContent = `${solvedCount} Solved`;
+      document.getElementById("skippedBadge").textContent = `${skippedCount} Skipped`;
+      document.getElementById("progressText").textContent = `${pct}% Done`;
+      document.getElementById("progressBar").style.width = `${pct}%`;
+
+      const mpPct = document.getElementById("mobileProgressPct");
+      const mpBar = document.getElementById("mobileProgressBar");
+      const mpSum = document.getElementById("mobPaletteSummary");
+      if (mpPct) mpPct.textContent = `${pct}% Done`;
+      if (mpBar) mpBar.style.width = `${pct}%`;
+      if (mpSum) mpSum.textContent = `${solvedCount} Solved • ${skippedCount} Skipped • ${qs.length - solvedCount} Pending`;
+
+      const buttonsHtml = qs.map((q, i) => {
+        const qidStr = String(q.id);
+        let cls = "bg-slate-100 text-slate-600 border-slate-200";
+        if (selectedAnswers[qidStr]) cls = "bg-emerald-500 text-white border-emerald-500 shadow-sm";
+        else if (skippedSet.has(qidStr)) cls = "bg-amber-400 text-white border-amber-400 shadow-sm";
+        const activeRing = i === currentIdx ? "ring-2 ring-indigo-600 ring-offset-1" : "";
+        return `<button type="button" onclick="jumpTo(${i})" class="${cls} ${activeRing} h-9 rounded-xl border font-extrabold text-xs">${i + 1}</button>`;
+      }).join("");
+
+      const deskP = document.getElementById("questionPalette");
+      const mobP = document.getElementById("questionPaletteMobile");
+      if (deskP) deskP.innerHTML = buttonsHtml;
+      if (mobP) mobP.innerHTML = buttonsHtml;
+    }
+
+    function startTimer(seconds) {
+      let remaining = seconds;
+      clearInterval(timerInterval);
+      const display = document.getElementById("timerDisplay");
+      const tick = () => {
+        const m = String(Math.floor(remaining / 60)).padStart(2, "0");
+        const s = String(remaining % 60).padStart(2, "0");
+        display.textContent = `${m}:${s}`;
+        if (remaining <= 0) {
+          clearInterval(timerInterval);
+          executeSubmitTest(true);
+        }
+        remaining--;
+      };
+      tick();
+      timerInterval = setInterval(tick, 1000);
+    }
+
+    function openSubmitModal(autoSubmit = false) {
+      if (autoSubmit) { executeSubmitTest(true); return; }
+      pendingAutoSubmit = false;
+      const total = (appState.questions || []).length;
+      const solved = Object.keys(selectedAnswers).length;
+      const skipped = skippedSet.size;
+      const pending = Math.max(0, total - solved);
+      document.getElementById("subSolvedCount").textContent = solved;
+      document.getElementById("subSkippedCount").textContent = skipped;
+      document.getElementById("subPendingCount").textContent = pending;
+      const m = document.getElementById("submitConfirmModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+    function closeSubmitModal() { closeModal("submitConfirmModal"); }
+
+    async function executeSubmitTest(autoSubmit = false) {
+      if (isSubmittingTest) return;
+      isSubmittingTest = true;
+      const btn = document.getElementById("confirmSubmitBtn");
+      if (btn) { btn.disabled = true; btn.textContent = "Locking..."; }
+      clearInterval(timerInterval);
+      try {
+        const res = await fetch("/api/submit-test", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ name: currentStudent, answers: selectedAnswers })
+        });
+        const data = await res.json();
+        closeSubmitModal();
+        if (data.ok) {
+          setSavedStudentName(data.student_name || currentStudent);
+          showReviewScreen(data);
+        } else {
+          alert(data.msg || "Submit nahi ho saka!");
+        }
+      } catch (e) {
+        closeSubmitModal();
+        alert("Network error: Test submit nahi hua, kripya dobara try karein.");
+      } finally {
+        isSubmittingTest = false;
+        if (btn) { btn.disabled = false; btn.textContent = "Confirm & Lock"; }
+      }
+    }
+
+    let toastTimer = null;
+    function showEdupathToast(text) {
+      const el = document.getElementById("edupathToast");
+      const txt = document.getElementById("edupathToastText");
+      if (!el || !txt) return;
+      txt.textContent = text || "Test locked!";
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+    function showReviewScreen(data) {
+      document.getElementById("entrySection").classList.add("hidden");
+      document.getElementById("testSection").classList.add("hidden");
+      document.getElementById("reviewSection").classList.remove("hidden");
+
+      const pct = data.total ? Math.round((data.score / data.total) * 100) : 0;
+      document.getElementById("reviewStudentName").textContent = `${data.student_name} - Result`;
+      document.getElementById("reviewSubmittedAt").textContent = `Submitted: ${data.submitted_at}`;
+      document.getElementById("resPercent").textContent = `${pct}%`;
+      document.getElementById("resCorrect").textContent = data.score;
+      document.getElementById("resWrong").textContent = data.wrong;
+      document.getElementById("resSkipped").textContent = data.skipped;
+
+      lockedReviewData = data;
+      currentReviewFilter = "all";
+      document.getElementById("stripMeta").textContent = `Score: ${data.score}/${data.total} (${pct}%) • Tap to expand`;
+      document.getElementById("reviewDetailsWrapper").classList.add("hidden");
+      document.getElementById("reviewToggleBtn").textContent = "Show Answers";
+      document.getElementById("ratingBox").classList.toggle("hidden", Boolean(data.has_rated));
+      renderFilteredReview("all");
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+
+    function filterReview(type) {
+      currentReviewFilter = type;
+      document.querySelectorAll(".rev-filter-btn").forEach(btn => {
+        const active = btn.dataset.filter === type;
+        if (active) btn.className = "rev-filter-btn px-3 py-1.5 rounded-full text-[11px] font-bold brand-gradient text-white shadow-sm";
+        else {
+          const map = {
+            all: "bg-slate-100 text-slate-700 border border-slate-200",
+            wrong: "bg-rose-50 text-rose-700 border border-rose-200",
+            correct: "bg-emerald-50 text-emerald-700 border border-emerald-200",
+            skipped: "bg-amber-50 text-amber-700 border border-amber-200"
+          };
+          btn.className = `rev-filter-btn px-3 py-1.5 rounded-full text-[11px] font-bold ${map[btn.dataset.filter]}`;
+        }
+      });
+      renderFilteredReview(type);
+    }
+
+    function renderFilteredReview(type) {
+      const list = (lockedReviewData && lockedReviewData.review) ? lockedReviewData.review : [];
+      const filtered = list.map((q, idx) => ({ ...q, originalIdx: idx + 1 })).filter(q => type === "all" || q.status === type);
+      const container = document.getElementById("reviewQuestionsList");
+      if (!filtered.length) {
+        container.innerHTML = `<p class="text-xs text-slate-500 text-center py-5">Is category me koi question nahi hai.</p>`;
+        return;
+      }
+      container.innerHTML = filtered.map(q => {
+        const badge = q.status === "correct"
+          ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-extrabold shrink-0">Right</span>`
+          : q.status === "wrong"
+          ? `<span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-700 text-[10px] font-extrabold shrink-0">Wrong</span>`
+          : `<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 text-[10px] font-extrabold shrink-0">Skipped</span>`;
+        return `
+          <div class="rounded-2xl p-3.5 sm:p-4 bg-slate-50/70 border border-slate-200/90">
+            <div class="flex items-start justify-between gap-2 mb-2.5">
+              <p class="font-bold text-slate-900 text-xs sm:text-sm leading-snug">${q.originalIdx}. ${formatMath(q.question)}</p>
+              ${badge}
+            </div>
+            ${getQuestionFigureSVG(q.question)}
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-2">
+              ${["A", "B", "C", "D"].map(opt => {
+                const val = q["opt_" + opt.toLowerCase()];
+                let style = "bg-white border-slate-200 text-slate-600";
+                if (opt === q.correct_opt) style = "bg-emerald-50 border-emerald-400 text-emerald-800 font-bold";
+                else if (opt === q.selected_opt && q.selected_opt !== q.correct_opt) style = "bg-rose-50 border-rose-400 text-rose-800 font-bold";
+                return `<div class="p-2 sm:p-2.5 rounded-xl border text-[11px] sm:text-xs flex items-center gap-2 ${style}"><span class="font-extrabold">${opt}.</span><span>${formatMath(val)}</span></div>`;
+              }).join("")}
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function toggleReviewDetails() {
+      const wrap = document.getElementById("reviewDetailsWrapper");
+      const btn = document.getElementById("reviewToggleBtn");
+      const isHidden = wrap.classList.toggle("hidden");
+      btn.textContent = isHidden ? "Show Answers" : "Hide Answers";
+    }
+
+    function setRating(n) {
+      chosenRating = n;
+      document.querySelectorAll("#starContainer .star-btn").forEach(btn => {
+        const s = Number(btn.dataset.star);
+        btn.classList.toggle("text-amber-400", s <= n);
+        btn.classList.toggle("text-slate-300", s > n);
+      });
+    }
+
+    async function submitRating() {
+      const feedback = document.getElementById("feedbackInput").value.trim();
+      const msg = document.getElementById("ratingMsg");
+      try {
+        const res = await fetch("/api/rate-website", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({ name: currentStudent, rating: chosenRating, feedback })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          msg.textContent = data.msg || "Shukriya! Aapki rating EDUPATH ko bhej diya gaya hai.";
+          msg.className = "text-xs font-bold text-emerald-600 mt-2";
+          msg.classList.remove("hidden");
+          setTimeout(() => document.getElementById("ratingBox").classList.add("hidden"), 800);
+        } else {
+          msg.textContent = data.msg || "Error!";
+          msg.className = "text-xs font-bold text-rose-600 mt-2";
+          msg.classList.remove("hidden");
+        }
+      } catch (e) {
+        msg.textContent = "Server error!";
+        msg.classList.remove("hidden");
+      }
+    }
+
+    function renderScoreboardContent() {
+      const body = document.getElementById("scoreboardBody");
+      const status = document.getElementById("scoreboardStatusText");
+      if (!appState.is_admin && appState.settings.scoreboard_public !== 1) {
+        status.textContent = "Private (Sirf Admin dekh sakte hain)";
+        body.innerHTML = `<div class="p-8 text-center text-slate-500 text-xs font-medium">Scoreboard abhi private hai. Admin public karne par hi sabko dikhega.</div>`;
+        return;
+      }
+      status.textContent = appState.settings.scoreboard_public === 1 ? `Public Leaderboard • ${appState.scores.length} Students` : `Admin View • ${appState.scores.length} Students`;
+      if (!appState.scores.length) {
+        body.innerHTML = `<div class="p-8 text-center text-slate-500 text-xs">Abhi kisi ne test submit nahi kiya hai.</div>`;
+        return;
+      }
+      body.innerHTML = appState.scores.map((r, i) => {
+        const isTop3 = i < 3;
+        const cardCls = i === 0 ? "rank-1" : i === 1 ? "rank-2" : i === 2 ? "rank-3" : "bg-slate-50 border border-slate-200/80";
+        const badge = i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : `#${i + 1}`;
+        const badgeCls = isTop3 ? "bg-white/70 text-lg" : "bg-indigo-100 text-indigo-700 text-xs font-black";
+        const pct = r.total_marks ? Math.round((r.score / r.total_marks) * 100) : 0;
+        return `
+          <div class="flex items-center justify-between gap-2.5 p-2.5 sm:p-3.5 rounded-2xl ${cardCls}">
+            <div class="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
+              <span class="w-9 h-9 rounded-xl ${badgeCls} flex items-center justify-center shrink-0">${badge}</span>
+              <div class="min-w-0 flex-1">
+                <p class="font-extrabold text-slate-900 text-xs sm:text-sm truncate flex items-center gap-1.5">
+                  <span class="truncate">${r.student_name}</span>
+                  ${i === 0 ? '<span class="px-1.5 py-0.5 rounded-md bg-amber-500 text-white text-[9px] font-black uppercase shrink-0">Top</span>' : ''}
+                </p>
+                <p class="text-[10px] text-slate-500 truncate">${r.submitted_at}</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0 pl-2">
+              <p class="font-black ${isTop3 ? 'text-slate-900' : 'text-emerald-600'} text-sm sm:text-base leading-none">${r.score}/${r.total_marks}</p>
+              <p class="text-[10px] font-bold ${isTop3 ? 'text-indigo-700' : 'text-slate-500'} mt-0.5">${pct}%</p>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    async function openScoreboard() {
+      const modal = document.getElementById("scoreboardModal");
+      modal.classList.remove("hidden"); modal.classList.add("flex");
+      renderScoreboardContent();
+      await loadState();
+      renderScoreboardContent();
+    }
+
+    async function openAdminModal() {
+      const modal = document.getElementById("adminModal");
+      modal.classList.remove("hidden"); modal.classList.add("flex");
+      if (appState.is_admin) showAdminDashboard();
+      else { document.getElementById("adminLoginBox").classList.remove("hidden"); document.getElementById("adminPanelBox").classList.add("hidden"); }
+      await loadState();
+      if (appState.is_admin) showAdminDashboard();
+    }
+
+    function showAdminDashboard() {
+      document.getElementById("adminLoginBox").classList.add("hidden");
+      document.getElementById("adminPanelBox").classList.remove("hidden");
+      const s = appState.settings || {};
+      document.getElementById("adminTestTitle").value = s.test_title || "";
+      document.getElementById("adminTimer").value = s.timer_minutes || 120;
+      document.getElementById("adminPublicToggle").checked = s.scoreboard_public === 1;
+      const pdfStatus = document.getElementById("adminPdfStatus");
+      if (pdfStatus) {
+        pdfStatus.textContent = s.pdf_url ? ("Active: " + s.pdf_url) : (appState.pdf_available ? "Active: Auto-detected from project folder" : "No PDF uploaded yet");
+      }
+      const folders = document.getElementById("adminFoldersList");
+      if (!appState.scores.length) folders.innerHTML = `<p class="text-xs text-slate-400">Abhi kisi student ne test attempt nahi kiya hai.</p>`;
+      else {
+        folders.innerHTML = appState.scores.map(r => `
+          <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+            <div class="min-w-0">
+              <p class="font-bold text-slate-900 truncate">locked_tests/${r.folder_name || 'student'}</p>
+              <p class="text-[11px] text-slate-600"><b>${r.student_name}</b> - Score: ${r.score}/${r.total_marks} (W:${r.wrong} / S:${r.skipped})</p>
+              <p class="text-[10px] text-amber-600 font-bold">Rating: ${r.rating ? r.rating + '/5' + (r.feedback ? ' - ' + r.feedback : '') : 'Not rated yet'}</p>
+            </div>
+            <button type="button" onclick="unlockStudent('${r.student_name.replace(/'/g, "\\'")}')" class="px-2.5 py-1.5 rounded-xl bg-rose-100 text-rose-700 font-bold hover:bg-rose-200 shrink-0">Unlock</button>
+          </div>
+        `).join("");
+      }
+      document.getElementById("adminQuestionsList").innerHTML = appState.questions.map((q, i) => `
+        <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+          <span class="truncate font-medium text-slate-700">${i + 1}. ${q.question} <b class="text-emerald-600">(${q.correct_opt})</b></span>
+          <button type="button" onclick="deleteQuestion(${q.id})" class="text-rose-600 font-bold hover:underline shrink-0">Delete</button>
+        </div>
+      `).join("");
+    }
+
+    async function unlockStudent(name) {
+      await fetch("/api/admin/reset-student", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: JSON.stringify({ name }) });
+      await loadState();
+      showAdminDashboard();
+    }
+
+    async function adminLogin() {
+      const password = document.getElementById("adminPasswordInput").value;
+      const err = document.getElementById("adminLoginError");
+      try {
+        const res = await fetch("/api/admin/login", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: JSON.stringify({ password }) });
+        const data = await res.json();
+        if (!data.ok) { err.textContent = data.msg || "Galat password!"; err.classList.remove("hidden"); return; }
+        err.classList.add("hidden");
+        await loadState();
+        showAdminDashboard();
+      } catch (e) { err.textContent = "Server se connect nahi ho paya!"; err.classList.remove("hidden"); }
+    }
+
+    async function saveAdminSettings() {
+      const msg = document.getElementById("adminSettingsMsg");
+      const fd = new FormData();
+      fd.append("test_title", document.getElementById("adminTestTitle").value);
+      fd.append("timer_minutes", document.getElementById("adminTimer").value);
+      fd.append("scoreboard_public", document.getElementById("adminPublicToggle").checked);
+      const logoFile = document.getElementById("adminLogoInput").files[0];
+      if (logoFile) fd.append("logo", logoFile);
+      const res = await fetch("/api/admin/settings", { method: "POST", credentials: "same-origin", body: fd });
+      const data = await res.json();
+      if (res.ok && data.ok) {
+        await loadState();
+        msg.textContent = "Settings & Logo successfully update ho gaye!";
+        msg.classList.remove("hidden");
+        setTimeout(() => msg.classList.add("hidden"), 2500);
+      } else alert(data.msg || "Settings save nahi ho saki.");
+    }
+
+    async function addQuestion() {
+      const payload = {
+        question: document.getElementById("newQ").value.trim(),
+        opt_a: document.getElementById("optA").value.trim(),
+        opt_b: document.getElementById("optB").value.trim(),
+        opt_c: document.getElementById("optC").value.trim(),
+        opt_d: document.getElementById("optD").value.trim(),
+        correct_opt: document.getElementById("correctOpt").value
+      };
+      if (!payload.question || !payload.opt_a || !payload.opt_b || !payload.opt_c || !payload.opt_d) { alert("Kripya question aur saare 4 options bharein!"); return; }
+      await fetch("/api/admin/add-question", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: JSON.stringify(payload) });
+      ["newQ", "optA", "optB", "optC", "optD"].forEach(id => document.getElementById(id).value = "");
+      await loadState();
+      showAdminDashboard();
+    }
+
+    async function deleteQuestion(id) {
+      await fetch(`/api/admin/delete-question/${id}`, { method: "DELETE", credentials: "same-origin" });
+      await loadState();
+      showAdminDashboard();
+    }
+
+    async function adminLogout() {
+      await fetch("/api/admin/logout", { method: "POST", credentials: "same-origin" });
+      await loadState();
+      closeModal("adminModal");
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      el.classList.add("hidden"); el.classList.remove("flex");
+    }
+
+    async function uploadAdminPdf() {
+      const inp = document.getElementById("adminPdfInput");
+      const msg = document.getElementById("adminPdfMsg");
+      if (!inp || !inp.files || !inp.files[0]) {
+        msg.textContent = "Pehle ek PDF file select karein.";
+        msg.className = "text-[11px] font-bold text-rose-600";
+        msg.classList.remove("hidden");
+        return;
+      }
+      const fd = new FormData();
+      fd.append("pdf", inp.files[0]);
+      try {
+        const res = await fetch("/api/admin/upload-pdf", { method: "POST", credentials: "same-origin", body: fd });
+        const data = await res.json();
+        if (res.ok && data.ok) {
+          pdfBytesCache = null; pdfDocRef = null;
+          msg.textContent = "PDF uploaded: " + (data.filename || data.pdf_url);
+          msg.className = "text-[11px] font-bold text-emerald-600";
+          msg.classList.remove("hidden");
+          inp.value = "";
+          await loadState();
+          showAdminDashboard();
+        } else {
+          msg.textContent = data.msg || "PDF upload nahi ho saka.";
+          msg.className = "text-[11px] font-bold text-rose-600";
+          msg.classList.remove("hidden");
+        }
+      } catch (e) {
+        msg.textContent = "Server error: PDF upload fail ho gaya.";
+        msg.className = "text-[11px] font-bold text-rose-600";
+        msg.classList.remove("hidden");
+      }
+    }
+
+    // --- PDF Viewer with Smooth Scrollbar + Page Scrubber + Fixed Phone Download ---
+    let pdfJsLibRef = null, pdfDocRef = null, pdfBytesCache = null, pdfPageNum = 1;
+    let pdfScale = window.innerWidth < 640 ? 0.96 : 1.22;
+    let pdfRenderQueue = [];
+    let pdfRenderingAll = false;
+
+    async function ensurePdfJs() {
+      if (pdfJsLibRef) return pdfJsLibRef;
+      const mod = await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69/build/pdf.min.mjs");
+      mod.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.8.69/build/pdf.worker.min.mjs";
+      pdfJsLibRef = mod;
+      return mod;
+    }
+
+    function clampPdfDpr() {
+      const dpr = window.devicePixelRatio || 1;
+      return window.innerWidth < 640 ? Math.min(dpr, 1.4) : Math.min(dpr, 1.8);
+    }
+
+    async function buildPdfStack() {
+      const stack = document.getElementById("pdfPagesStack");
+      const status = document.getElementById("pdfViewerStatus");
+      const scrubber = document.getElementById("pdfPageScrubber");
+      if (!pdfDocRef || !stack) return;
+      stack.innerHTML = "";
+      const total = pdfDocRef.numPages;
+      if (scrubber) { scrubber.min = 1; scrubber.max = total; scrubber.value = 1; }
+      document.getElementById("pdfPageInfo").textContent = `1 / ${total}`;
+      document.getElementById("pdfZoomInfo").textContent = `${Math.round(pdfScale * 100)}%`;
+
+      const dpr = clampPdfDpr();
+      for (let p = 1; p <= total; p++) {
+        const page = await pdfDocRef.getPage(p);
+        const viewport = page.getViewport({ scale: pdfScale });
+        const wrap = document.createElement("div");
+        wrap.dataset.page = String(p);
+        wrap.className = "w-full flex flex-col items-center";
+        const label = document.createElement("span");
+        label.className = "text-[10px] font-bold text-slate-400 mb-1";
+        label.textContent = `Page ${p} of ${total}`;
+        const canvas = document.createElement("canvas");
+        canvas.className = "max-w-full h-auto rounded-xl bg-white shadow-xl";
+        canvas.width = Math.floor(viewport.width * dpr);
+        canvas.height = Math.floor(viewport.height * dpr);
+        canvas.style.width = `${Math.floor(viewport.width)}px`;
+        canvas.style.height = `${Math.floor(viewport.height)}px`;
+        wrap.appendChild(label);
+        wrap.appendChild(canvas);
+        stack.appendChild(wrap);
+        const ctx = canvas.getContext("2d", { alpha: false });
+        const transform = dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : null;
+        await page.render({ canvasContext: ctx, viewport, transform }).promise;
+        if (status) status.textContent = p < total ? `Loaded ${p}/${total} pages...` : "";
+      }
+      updatePdfControls();
+    }
+
+    function updatePdfControls() {
+      const total = pdfDocRef ? pdfDocRef.numPages : 1;
+      document.getElementById("pdfPageInfo").textContent = `${pdfPageNum} / ${total}`;
+      document.getElementById("pdfZoomInfo").textContent = `${Math.round(pdfScale * 100)}%`;
+      document.getElementById("pdfPrevBtn").disabled = pdfPageNum <= 1;
+      document.getElementById("pdfNextBtn").disabled = pdfPageNum >= total;
+      const scrubber = document.getElementById("pdfPageScrubber");
+      if (scrubber) scrubber.value = String(pdfPageNum);
+    }
+
+    function onPdfContainerScroll() {
+      const container = document.getElementById("pdfScrollContainer");
+      const pctEl = document.getElementById("pdfScrollPct");
+      if (!container) return;
+      const maxScroll = Math.max(1, container.scrollHeight - container.clientHeight);
+      const pct = Math.min(100, Math.max(0, Math.round((container.scrollTop / maxScroll) * 100)));
+      if (pctEl) pctEl.textContent = `${pct}%`;
+
+      const wraps = container.querySelectorAll("[data-page]");
+      if (!wraps.length) return;
+      const cRect = container.getBoundingClientRect();
+      let closest = 1, bestDist = Infinity;
+      wraps.forEach(w => {
+        const r = w.getBoundingClientRect();
+        const dist = Math.abs(r.top - (cRect.top + 80));
+        if (dist < bestDist) { bestDist = dist; closest = Number(w.dataset.page || 1); }
+      });
+      pdfPageNum = closest;
+      updatePdfControls();
+    }
+
+    function scrollToPdfPage(num) {
+      if (!pdfDocRef) return;
+      const clamped = Math.min(pdfDocRef.numPages, Math.max(1, Number(num) || 1));
+      pdfPageNum = clamped;
+      const target = document.querySelector(`#pdfPagesStack [data-page="${clamped}"]`);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      updatePdfControls();
+    }
+
+    function scrubPdfPage(val) { scrollToPdfPage(val); }
+    function pdfPrevPage() { if (pdfPageNum > 1) scrollToPdfPage(pdfPageNum - 1); }
+    function pdfNextPage() { if (pdfDocRef && pdfPageNum < pdfDocRef.numPages) scrollToPdfPage(pdfPageNum + 1); }
+    async function pdfZoom(delta) {
+      pdfScale = Math.min(1.9, Math.max(0.7, +(pdfScale + delta).toFixed(2)));
+      if (pdfDocRef) await buildPdfStack();
+    }
+    function closePdfModal() { closeModal("pdfViewerModal"); }
+
+    async function fetchPdfBlob(forceRefresh = false) {
+      const statusEl = document.getElementById("pdfPortalStatus");
+      if (statusEl) statusEl.classList.add("hidden");
+      if (!forceRefresh && pdfBytesCache && pdfBytesCache.byteLength > 200) {
+        return new Blob([pdfBytesCache], { type: "application/pdf" });
+      }
+      const urls = [
+        "/api/answer-key-pdf",
+        "/api/download-question-paper",
+        "/static/Class%2010%20Maths%2050%20Hard%20MCQ_4.pdf",
+        "/static/Class%2010%20Maths%2050%20Hard%20MCQ.pdf"
+      ];
+      for (const url of urls) {
+        try {
+          const res = await fetch(url, { credentials: "same-origin" });
+          if (res.ok) {
+            const ct = (res.headers.get("content-type") || "").toLowerCase();
+            const buf = await res.arrayBuffer();
+            const blob = new Blob([buf], { type: "application/pdf" });
+            if (blob.size > 200 && (ct.includes("pdf") || blob.type.includes("pdf"))) {
+              pdfBytesCache = buf;
+              pdfDocRef = null;
+              return blob;
+            }
+          }
+        } catch (_) {}
+      }
+      return null;
+    }
+
+    async function openPdfPortal() {
+      const statusEl = document.getElementById("pdfPortalStatus");
+      const modal = document.getElementById("pdfViewerModal");
+      const status = document.getElementById("pdfViewerStatus");
+      modal.classList.remove("hidden"); modal.classList.add("flex");
+      if (status) status.textContent = "Loading PDF...";
+      const blob = await fetchPdfBlob(false);
+      if (!blob) {
+        closePdfModal();
+        if (statusEl) { statusEl.textContent = "PDF file server folder me nahi mili."; statusEl.classList.remove("hidden"); }
+        return;
+      }
+      try {
+        if (!pdfDocRef) {
+          const pdfjsLib = await ensurePdfJs();
+          const bytes = new Uint8Array(await blob.arrayBuffer());
+          const task = pdfjsLib.getDocument({ data: bytes, disableAutoFetch: true, disableStream: false });
+          pdfDocRef = await task.promise;
+        }
+        pdfPageNum = 1;
+        pdfScale = window.innerWidth < 640 ? 0.96 : 1.22;
+        await buildPdfStack();
+      } catch (e) {
+        if (status) status.textContent = "In-app preview failed. Tap Save to download PDF.";
+      }
+    }
+
+    async function downloadPdfPortal() {
+      const statusEl = document.getElementById("pdfPortalStatus");
+      const filename = "Edupath_Class_10_Maths_50_MCQ_Syed_Muhammad_Imran.pdf";
+      const blob = await fetchPdfBlob(false);
+      if (blob) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        a.rel = "noopener";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        // Fallback for mobile browsers that ignore programmatic download on blob URLs
+        if (window.innerWidth < 640) {
+          setTimeout(() => {
+            window.open("/api/download-question-paper", "_blank", "noopener,noreferrer");
+          }, 350);
+        }
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        return;
+      }
+      if (statusEl) { statusEl.textContent = "Download nahi ho paya."; statusEl.classList.remove("hidden"); }
+    }
+
+    (async function boot() {
+      syncSavedStudentUI();
+      await loadState();
+      const savedName = getSavedStudentName();
+      if (savedName) {
+        startTest(savedName);
+      }
+    })();
+  </script>
+  <footer class="max-w-5xl mx-auto px-3 sm:px-4 pt-3 pb-8 text-center">
+    <p class="text-[11px] font-semibold text-slate-400">
+      EDUPATH &bull; Class 10 Board Prep &bull; Syed Muhammad Imran
+    </p>
+  </footer>
+  <div id="edupathToast" class="edupath-toast px-4 py-2.5 rounded-2xl bg-slate-900/95 text-white text-xs font-bold shadow-2xl border border-white/15 flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+    <span id="edupathToastText">Test locked!</span>
+  </div>
+</body>
+</html>
